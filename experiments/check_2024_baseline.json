@@ -1,0 +1,9 @@
+{
+  "name": "logistic_baseline",
+  "train_rows": 655207,
+  "test_rows": 111793,
+  "test_positive_rate": 0.1649477158677198,
+  "seconds": 6.563000000001921,
+  "AP": 0.5412669199981419,
+  "ROC_AUC": 0.80715009693224
+}

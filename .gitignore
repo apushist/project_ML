@@ -78,6 +78,15 @@ target/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+.deps/
+chicago_crashes.csv
+chicago_crashes_official.csv
+chicago_crashes_official.partial.csv
+chicago_crashes_2026.csv
+chicago_crashes_2026.partial.csv
+chicago_crashes_2026_sample.csv
+stage3_results/
+catboost_info/
 
 # IPython
 profile_default/
