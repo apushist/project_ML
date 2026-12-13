@@ -1,0 +1,8 @@
+{
+  "source": "https://data.cityofchicago.org/resource/85ca-t3if.csv",
+  "sha256": "5ee4050338ba2b3b0d88014ba5a436ff4c7423468687900d2352a1f3906ec3c0",
+  "rows_after_target_filter": 103671,
+  "min_date": "2026-01-01 00:00:00",
+  "max_date": "2026-12-06 02:05:00",
+  "training_snapshot_ends": "2025-04-20 01:42:00"
+}

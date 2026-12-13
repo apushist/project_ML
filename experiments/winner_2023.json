@@ -1,0 +1,11 @@
+{
+  "name": "catboost_d6_l210",
+  "kind": "catboost",
+  "features": "time_location",
+  "params": {
+    "iterations": 120,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 10
+  }
+}
