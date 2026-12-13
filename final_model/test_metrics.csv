@@ -1,0 +1,10 @@
+,value
+threshold,0.13
+n,105186.0
+pos_rate,0.1719
+mean_pred,0.1523
+AP,0.5593
+ROC_AUC,0.813
+Precision,0.3402
+Recall,0.7507
+F1.7,0.573
