@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "name": "catboost_geo",
+    "kind": "catboost",
+    "features": "geo",
+    "params": {
+      "iterations": 120,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 3
+    }
+  },
+  "threshold": 0.13,
+  "beta": 1.7,
+  "train_years": [
+    2018,
+    2025
+  ],
+  "test_year": 2026,
+  "trained_at": "2026-12-13T16:48:12.080275",
+  "n_train": 875935,
+  "n_test": 105186,
+  "features_variant": "geo",
+  "reference_columns": [
+    "LATITUDE",
+    "LONGITUDE",
+    "INTERSECTION_RELATED_I"
+  ],
+  "versions": {
+    "catboost": "1.2.10",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  }
+}
